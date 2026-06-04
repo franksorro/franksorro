@@ -41,6 +41,7 @@
   <img src="https://img.shields.io/static/v1?label=&message=redis&color=7a0c00&style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/static/v1?label=&message=dynamodb&color=2d6fb2&style=for-the-badge&logo=amazon-dynamodb&logoColor=white" alt="DynamoDB" />
   <img src="https://img.shields.io/static/v1?label=&message=Mongo-DB&color=589636&style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/static/v1?label=&message=Memcached&color=57717e&style=for-the-badge&logo=memcached&logoColor=white" alt="Memcached" />
 </p>
 
 #### Version Control & CI/CD
@@ -59,9 +60,18 @@
   <img src="https://img.shields.io/static/v1?label=&message=Slack&color=3e0d24&style=for-the-badge&logo=slack&logoColor=white" alt="Slack" />
   <img src="https://img.shields.io/static/v1?label=&message=ClickUp&color=7485fc&style=for-the-badge&logo=clickup&logoColor=white" alt="ClickUp" />
   <img src="https://img.shields.io/static/v1?label=&message=asana&color=f06a6a&style=for-the-badge&logo=asana&logoColor=white" alt="Asana" />
+  <img src="https://img.shields.io/static/v1?label=&message=Jira&color=0052cc&style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+</p>
+
+#### AI Tools
+<p align="left">
+  <img src="https://img.shields.io/static/v1?label=&message=Claude%20AI&color=d97757&style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude AI" />
+  <img src="https://img.shields.io/static/v1?label=&message=ChatGPT&color=74aa9c&style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
 </p>
 
 #### Others
 <p align="left">
   <img src="https://img.shields.io/static/v1?label=&message=MarkDown&color=000000&style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
+  <img src="https://img.shields.io/static/v1?label=&message=Postman&color=FF6C37&style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/static/v1?label=&message=Charles&color=fcc438&style=for-the-badge&logo=charles&logoColor=black" alt="Charles" />
 </p>
