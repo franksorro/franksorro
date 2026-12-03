@@ -23,7 +23,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&rank_icon=github&show=prs_merged,reviews&custom_title=GitHub%20Stats&theme=light_github
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&rank_icon=github&hide=prs,issues&custom_title=GitHub%20Stats&theme=light_github
           path: profile/stats-light.svg
           token: ${{ secrets.STATS_TOKEN }}
           fail_on_error: true
@@ -32,7 +32,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&rank_icon=github&show=prs_merged,reviews&custom_title=GitHub%20Stats&theme=dark_github
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&rank_icon=github&hide=prs,issues&custom_title=GitHub%20Stats&theme=dark_github
           path: profile/stats-dark.svg
           token: ${{ secrets.STATS_TOKEN }}
           fail_on_error: true
@@ -41,7 +41,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide=swift&exclude_repo=iFS,ApiManager&theme=light_github
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide=swift,html,css&exclude_repo=iFS,ApiManager&theme=light_github
           path: profile/top-langs-light.svg
           token: ${{ secrets.STATS_TOKEN }}
           fail_on_error: true
@@ -50,7 +50,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide=swift&exclude_repo=iFS,ApiManager&theme=dark_github
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide=swift,html,css&exclude_repo=iFS,ApiManager&theme=dark_github
           path: profile/top-langs-dark.svg
           token: ${{ secrets.STATS_TOKEN }}
           fail_on_error: true
